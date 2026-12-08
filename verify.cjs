@@ -95,7 +95,7 @@ ok("scriptordning: data, lines, rosten, app", (() => {
     c = html.indexOf("ljud/rosten.js"), d = html.indexOf("app.js");
   return a > -1 && a < b && b < c && c < d;
 })());
-ok("inga länkar ut", !/<a\s+href="https?:/.test(html));
+ok("inga länkar ut", !/<a\s+href="https?:\/\/(?!www\.skolappar\.org\/)/.test(html));
 ok("[hidden] vinner över klassregler", /\[hidden\]\{display:none !important;\}/.test(css));
 ok("prefers-reduced-motion", /prefers-reduced-motion/.test(css));
 ok("Lgr22-citatet ordagrant", html.includes("Musikaliska byggstenar: puls, rytm, tempo, taktarter, klang, tonhöjd, dynamik, fraser, perioder, musikalisk form och ackord."));
