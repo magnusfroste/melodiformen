@@ -67,6 +67,8 @@ main{
   margin:0;text-align:center;font-size:clamp(17px,2.1vh,23px);font-weight:700;
   color:var(--mork);min-height:1.4em;
 }
+.nastarad{display:flex;justify-content:center;flex:0 0 auto;}
+.nastarad[hidden]{display:none;}
 .svar.fel{color:var(--fel);}
 .svar.ratt{color:#1f7a3d;}
 
